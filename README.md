@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MagicLayer Studio 🎨✨
+
+MagicLayer Studio, powered by **LayerOS**, is a next-generation universal AI editing platform that transforms any uploaded file into editable “Magic Layers.” It combines the capabilities of top creative tools into a single, unified experience.
 
 ## Getting Started
 
-First, run the development server:
+Follow these step-by-step instructions to get the project up and running on your local machine.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### Prerequisites
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Before you begin, ensure you have the following installed:
+- **Node.js** (v18.17 or newer)
+- **npm** (Node Package Manager)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Installation & Running the App
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Open your terminal or command prompt**
+   Navigate to the project folder where the `package.json` is located.
+   ```bash
+   cd path/to/magiclayer-studio
+   ```
 
-## Learn More
+2. **Install the Dependencies**
+   Run the following command to download and install all required packages:
+   ```bash
+   npm install
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+3. **Start the Development Server**
+   Once the installation is complete, start the Next.js development server:
+   ```bash
+   npm run dev
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+4. **Open the Application**
+   Open your favorite web browser and navigate to:
+   [http://localhost:3000](http://localhost:3000)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+### Features Included
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Landing Page**: A highly responsive, modern landing page with smooth animations and interactive components.
+- **Editor Workspace**: A full-featured canvas editor environment built with Next.js App Router, Tailwind CSS v4, and Zustand state management.
+- **Responsive Layout**: Seamlessly adapts to Desktop, Tablet, and Mobile devices with off-canvas sidebar panels.
+- **AI Extraction Mockups**: A mocked pipeline demonstrating how objects, text, and backgrounds are extracted into Magic Layers.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Built With
+
+- [Next.js 15](https://nextjs.org/) - React Framework
+- [Tailwind CSS v4](https://tailwindcss.com/) - Utility-first CSS framework
+- [Shadcn UI](https://ui.shadcn.com/) - Beautifully designed components
+- [Zustand](https://zustand-demo.pmnd.rs/) - Lightweight state management
+- [Framer Motion](https://www.framer.com/motion/) - Animation library
+
+---
+&copy; 2026 LayerOS. Made by Sakshi Joshi.
